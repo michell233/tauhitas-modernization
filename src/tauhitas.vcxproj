@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{1409403b-fd3d-456a-b212-5497f2cb048d}</ProjectGuid>
+    <RootNamespace>tauhitas</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>LPCP;BUILD_CPXSTATIC;SECBOUNDS;_CRT_SECURE_NO_WARNINGS;CPLEX7</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>C:\Users\eluft\Documents\DESTATIS\scipoptheaders-4.0.0\include;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\XPress;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\scip-3.1.1\src;C:\Users\eluft\Documents\DESTATIS\tauhitas\tauhitas;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\Cplex\Cplex75\include\ilcplex;C:\Users\eluft\Documents\DESTATIS\zulu17.64.17-ca-jdk17.0.18-win_i686\zulu17.64.17-ca-jdk17.0.18-win_i686\include\win32;C:\Users\eluft\Documents\DESTATIS\zulu17.64.17-ca-jdk17.0.18-win_i686\zulu17.64.17-ca-jdk17.0.18-win_i686\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <CompileAs>CompileAsCpp</CompileAs>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>C:\Users\eluft\Documents\DESTATIS\scip-4.0.0.win.x86.vc14.opt.spx2.lib;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\XPress;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\scip-3.1.1\lib;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\soplex-2.0.1\lib;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\Cplex\Cplex75\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>cplex75.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+      <OutputFile>$(OutDir)CSPlibCPLEX$(TargetExt)</OutputFile>
+      <ImportLibrary>$(OutDir)CSPlibCPLEX.lib</ImportLibrary>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>LPCP;BUILD_CPXSTATIC;SECBOUNDS;_CRT_SECURE_NO_WARNINGS;CPLEX7</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>C:\Users\eluft\Documents\DESTATIS\scipoptheaders-4.0.0\include;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\XPress;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\scip-3.1.1\src;C:\Users\eluft\Documents\DESTATIS\tauhitas\tauhitas;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\Cplex\Cplex75\include\ilcplex;C:\Users\eluft\Documents\DESTATIS\zulu17.64.17-ca-jdk17.0.18-win_i686\zulu17.64.17-ca-jdk17.0.18-win_i686\include\win32;C:\Users\eluft\Documents\DESTATIS\zulu17.64.17-ca-jdk17.0.18-win_i686\zulu17.64.17-ca-jdk17.0.18-win_i686\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <CompileAs>CompileAsCpp</CompileAs>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>C:\Users\eluft\Documents\DESTATIS\scip-4.0.0.win.x86.vc14.opt.spx2.lib;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\XPress;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\scip-3.1.1\lib;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\soplex-2.0.1\lib;C:\Users\eluft\Documents\DESTATIS\Solvers\Solvers\Cplex\Cplex75\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>cplex75.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+      <OutputFile>$(OutDir)CSPlibCPLEX$(TargetExt)</OutputFile>
+      <ImportLibrary>$(OutDir)CSPlibCPLEX.lib</ImportLibrary>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>SECBOUNDS;_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>C:\Users\eluft\Documents\DESTATIS\zulu17.64.17-ca-jdk17.0.18-win_x64\zulu17.64.17-ca-jdk17.0.18-win_x64\include\win32;C:\Users\eluft\Documents\DESTATIS\zulu17.64.17-ca-jdk17.0.18-win_x64\zulu17.64.17-ca-jdk17.0.18-win_x64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>TauArgus-Bridge.jar;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>SECBOUNDS;_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>C:\Users\eluft\Documents\DESTATIS\zulu17.64.17-ca-jdk17.0.18-win_x64\zulu17.64.17-ca-jdk17.0.18-win_x64\include\win32;C:\Users\eluft\Documents\DESTATIS\zulu17.64.17-ca-jdk17.0.18-win_x64\zulu17.64.17-ca-jdk17.0.18-win_x64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>TauArgus-Bridge.jar;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspback.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspbranc.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspbridg.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspcapa.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspcard.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspcover.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspdebug.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\Cspdefns.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\CSPGLOB.H" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\CSPGLOB2.H" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\CSPGOMO.H" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspheur.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\CSPLOAD.H" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspmain.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspnet.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspprep.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspprice.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspsep.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\cspsolve.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\Jjsolver.h" />
+    <ClInclude Include="..\..\CSP-master-TH\CSP-master\src\mt1rc.h" />
+    <ClInclude Include="Aconst.h" />
+    <ClInclude Include="ADefs.h" />
+    <ClInclude Include="AErrors.h" />
+    <ClInclude Include="AHier.h" />
+    <ClInclude Include="ALList.h" />
+    <ClInclude Include="Amain.h" />
+    <ClInclude Include="AMiscFunc.h" />
+    <ClInclude Include="AMyIO.h" />
+    <ClInclude Include="AMyLoadProb.h" />
+    <ClInclude Include="APCSPglobs.h" />
+    <ClInclude Include="ATabs.h" />
+    <ClInclude Include="HiTaSCtrl.h" />
+    <ClInclude Include="HiTaSCtrl_wrap.h" />
+    <ClInclude Include="ICallback.h" />
+    <ClInclude Include="IProgressListener.h" />
+    <ClInclude Include="pcspmain.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="WrapCSP.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspback.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspbranc.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\Cspbridg.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspcapa.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\Cspcard.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspcover.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspdebug.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspgomo.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspheur.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\Cspmain.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\Cspnet.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspprep.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspprice.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspsep.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\cspsolve.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\Jjsolver.c" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\MT1RC.C" />
+    <ClCompile Include="..\..\CSP-master-TH\CSP-master\src\My_time.c" />
+    <ClCompile Include="Adefs.cpp" />
+    <ClCompile Include="Ahier.cpp" />
+    <ClCompile Include="ALList.cpp" />
+    <ClCompile Include="AMiscFunc.cpp" />
+    <ClCompile Include="Amyio.cpp" />
+    <ClCompile Include="AMyLoadProb.cpp" />
+    <ClCompile Include="ATabs.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Versioninfo.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
