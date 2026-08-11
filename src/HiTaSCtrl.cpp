@@ -34,6 +34,7 @@
 #include <fstream>
 #include <stdlib.h>
 #include <cstdio>
+#include <stdio.h>
 
 #if defined(_WIN32) || defined(__WIN32__) || defined(__CYGWIN__)
     #define IMPORTFUNC __declspec(dllimport)
@@ -50,6 +51,19 @@ double MAX_TIME;
 int MyStopTime()
 {
     return m_Callback->SetStopTime();
+}
+
+int GetFCPMode() {
+    FILE* fcpFile = fopen("fcp_variant.txt", "r");
+    if (fcpFile) {
+        int mode = 0;
+        if (fscanf(fcpFile, "%d", &mode) == 1) {
+            fclose(fcpFile);
+            return mode;
+        }
+        fclose(fcpFile);
+    }
+    return -1; 
 }
 
 ///////////////////////////////////////////////////////////////////////
@@ -1463,6 +1477,7 @@ long HiTaSCtrl::AHiTaS(const char* ParsFile, const char* FilesFile, long MaxTime
                                     Update(BTab, Tab, ReturnCode, MaxBounds); // Update suppressions in BTab                                   
                                     break;
                                 case NEW_TAB:
+                                {
                                     PPDEBUG ? JJUit=OpenFile(OutName.c_str(),"a") : JJUit=OpenFile(OutName.c_str(),"w");
 
                                     for (unsigned int uk=0;uk<SubGs[i]->Gname.size();uk++)
@@ -1659,6 +1674,7 @@ long HiTaSCtrl::AHiTaS(const char* ParsFile, const char* FilesFile, long MaxTime
                                     Tab.SaveBasisStatsAfter(TableList,BTab);  // Save statuses of table after JJ
                                     ListsOfTables[TableName] = TableList;                                    
                                     break;
+                                }
                                 case -90:      // Error: stop
                                     LogPrintf(LogName,"Error in TestNewTable()\nExiting\n");
                                     //fcloseall();
